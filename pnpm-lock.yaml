@@ -12,14 +12,14 @@ importers:
         specifier: 2.0.0-beta.66
         version: 2.0.0-beta.66
       vue:
-        specifier: ^3.5.45
-        version: 3.5.45
+        specifier: ^3.5.46
+        version: 3.5.46
       vuepress:
         specifier: 2.0.0-beta.66
-        version: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+        version: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
       vuepress-theme-hope:
         specifier: 2.0.0-beta.235
-        version: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+        version: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
 
 packages:
 
@@ -1025,41 +1025,41 @@ packages:
       vite: ^4.0.0
       vue: ^3.2.25
 
-  '@vue/compiler-core@3.5.45':
-    resolution: {integrity: sha512-XGHJrM6ufZARAc/w+tyOswStw9tdKiqCKBScI4gGaNxD+aaGu/HQWgKJ+JItjRLPqenQ7iE7G8AJC7T5ew1p+g==}
+  '@vue/compiler-core@3.5.46':
+    resolution: {integrity: sha512-yb+N8/mgBcoeqCJPVyJI/D3OphLrSMXnB3ZQUNmRLU/1fsMW4bFfdJWNi9oIj7+EA3ULKKkP7b/VCpcYQYeiuQ==}
 
-  '@vue/compiler-dom@3.5.45':
-    resolution: {integrity: sha512-LbP2d19GSOYGPmvMBBCVJVlv7TKtjM1Cfeyu3cYia720pknZP+1cLX7H5MVatvruT6MuJhiPuNbQBW/MDn/EwA==}
+  '@vue/compiler-dom@3.5.46':
+    resolution: {integrity: sha512-Bj3lCSw3DQnDRDxw115XqdLDd0+18Nftlgd8OXSGG+ud74hxJIE17eYrM+VWgQrTMsvJbLh9Hzf2MkwAzru36Q==}
 
-  '@vue/compiler-sfc@3.5.45':
-    resolution: {integrity: sha512-MKFjb2UX0M/l/jhfzqMLrI8VM4pfvFKG3pqFZkSZFHRLtNld/O4RtUPZFWSwhro/14qP88UQEkWzHxAZAQ0tsw==}
+  '@vue/compiler-sfc@3.5.46':
+    resolution: {integrity: sha512-hjUvMxGh+QIgegwksfp6BRBYleE/a8veZHvTR6sa+o+bM4HU+WnrUZlhN0X+pDcsl8Lhwmbu72xPvLMk3XUwog==}
 
-  '@vue/compiler-ssr@3.5.45':
-    resolution: {integrity: sha512-RF5sbZOfYz5AK00tOJUn2PwFXR2fS1u2HVzI8D9VF9rGAFxuGBqg2bB1kJ3ZHMprqSltXnT9MZE1IsqjSM8oew==}
+  '@vue/compiler-ssr@3.5.46':
+    resolution: {integrity: sha512-qebChL3aP0m1k+TlSf+fZWvOwAf3flBCi5o+n01ykR3DX4mTIWheFltmoiQ12+z66/4cGeXqbB2P7sPWkGhQNQ==}
 
   '@vue/devtools-api@6.5.0':
     resolution: {integrity: sha512-o9KfBeaBmCKl10usN4crU53fYtC1r7jJwdGKjPT24t348rHxgfpZ0xL3Xm/gLUYnc0oTp8LAmrxOeLyu6tbk2Q==}
 
-  '@vue/reactivity@3.5.45':
-    resolution: {integrity: sha512-WqkyubNWpI4OYBOipSrjIssMdJO8K1i9Zts/Wm8Er10/0msOEwCyWWWvZnAI7WW3kQsTong6DJp8Cbb+vd4cPA==}
+  '@vue/reactivity@3.5.46':
+    resolution: {integrity: sha512-+FHtYTvGxgFoX3oRs7soz6JHizGv50Q26WJN6PWtXuTLXRfkfUpDUTRuoTA/kiZVVt8NMeMpsPQLh9h++ReUjQ==}
 
   '@vue/repl@2.5.8':
     resolution: {integrity: sha512-IvOlNhka4VKDQZS9FIceFFWyPibzqAUHyjHOoe8cMZmeP7H3H7mfMqvzQ0l1wjMAqqeEcgpFhSzMWsTEL4XZeA==}
 
-  '@vue/runtime-core@3.5.45':
-    resolution: {integrity: sha512-bzIO3+FABjpj85uIKSc+Qnj36/sxDNI3tcH9i6w6xKA1k6e0ejv0G0jMCfeJBvK3yGL5XbJ3DMZj+ClqyCHFYw==}
+  '@vue/runtime-core@3.5.46':
+    resolution: {integrity: sha512-eJUzKAUaHAmtnys/l9qduPzUnBrYMkmsCU7TN+vbSOSpm8kcETT7nacKxIO4MBej/XiOraVzq+lSeZv7o1//jQ==}
 
-  '@vue/runtime-dom@3.5.45':
-    resolution: {integrity: sha512-ZvRTFMDgfqTDYWvJfoVpQTJx1RN5M6l7Pyd6wfdY2NaXzbPQVh9ezeQYFbNPP6bIcRVn2SqSSR25N/jSW69BFw==}
+  '@vue/runtime-dom@3.5.46':
+    resolution: {integrity: sha512-6L7lbBvXTYBFFjIt25a0pgdpmn3Ns8RqUnNVibRzF4bgyiWJvqOhKEV5MXYWKlCttZE3aGeJN8mveo+6IrIKXA==}
 
-  '@vue/server-renderer@3.5.45':
-    resolution: {integrity: sha512-1fNXUHhhsWf4EVL4XixbGBU5mKdiIXJAB82feHRTyPPo6ZUEYWIJuEeUl3mVV6QDBp50HJOX4obLhxYXlrjrzA==}
+  '@vue/server-renderer@3.5.46':
+    resolution: {integrity: sha512-4mc0YWREc6OZ5pDCigvKPDzIUV+aciiH92yvyTS6xaHHxW/80rMceQQn11pYe7OEEBt2YQgYWR9zF8QF30GJUQ==}
 
   '@vue/shared@3.5.42':
     resolution: {integrity: sha512-2rPxex1jQf4jvl9MOHl6YaXCPcrNqz/FstMOEh3QWY+/OME9nQTvl9WYeCwhW7AFjaR0SnngZGlp/wkR6rkI6g==}
 
-  '@vue/shared@3.5.45':
-    resolution: {integrity: sha512-ue9fgHmVNPlP7iW3+cxoBX/Cnlw53dHlVSw0JKGY6z1lObg8pHoj928M2nzG4/yVsMZ3NaRZ2s2z61uC16NDwQ==}
+  '@vue/shared@3.5.46':
+    resolution: {integrity: sha512-P1WePbdzHrcIciWtmY2Im9EFhdakd3rZxYqvalOa3SfoxtF35Q8Uhmj1tKn6bWP4utcOpN8ao6BoJUItq0Uf+g==}
 
   '@vuepress/bundler-vite@2.0.0-beta.66':
     resolution: {integrity: sha512-qX/ROiieQYggGXz/NCr3i9okcuRdSPizUn/RqDWT26gGqLLtX/qab8/+LJrQ8WMN5XqrSYsSvbY8W3jb1Iu7tw==}
@@ -1504,8 +1504,8 @@ packages:
     resolution: {integrity: sha512-HTUrgRJ7r4dsZKU6GjmpfRK1O76h97Z8MfS1G0FozR+oF2kG6Vfe8JE6zwrkbxigziPHinCJ+gCPjA9EaBDtRw==}
     engines: {node: '>= 6'}
 
-  csstype@3.2.3:
-    resolution: {integrity: sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==}
+  csstype@3.2.4:
+    resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
 
   custom-event-polyfill@1.0.7:
     resolution: {integrity: sha512-TDDkd5DkaZxZFM8p+1I3yAlvM3rSr1wbrOliG4yJiwinMZN8z/iGL7BTlDkrJcYTmgUSb4ywVCc3ZaUtOtC76w==}
@@ -2540,11 +2540,6 @@ packages:
   ms@2.1.2:
     resolution: {integrity: sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w==}
 
-  nanoid@3.3.18:
-    resolution: {integrity: sha512-DTg4MJbGMWkfi6VZFdNt2/caMbQy4Ou+Op/hJQvGEWcnVfoA1QA+xzRKAzw9jD6+GVOOeYr/mIcuDSdug6F6+w==}
-    engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
-    hasBin: true
-
   nanoid@3.3.20:
     resolution: {integrity: sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt5J/8b3pok8rT6qxGWF6hxMyJiEYtAf+FVyYuD9hRaDqX5uPFYJ4ZQ==}
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
@@ -2686,10 +2681,6 @@ packages:
 
   postcss-value-parser@4.2.0:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
-
-  postcss@8.5.28:
-    resolution: {integrity: sha512-RRuzqDtt5Y9h3quz5hWhK+TPnsmVs6WwSU6LkJMeY4HstUEDuYTG8UJSdawMRzmzAtV+KEoG8N3Qg2qLy5vM/A==}
-    engines: {node: ^10 || ^12 || >=14}
 
   postcss@8.5.30:
     resolution: {integrity: sha512-zkd+e9S1AQHhmaBKye9zlFHWjOwVgqXl1q3ECYy8561K7qxR2cREf/STLskulBFd78k6AOFeA+ff1TtEzk9bAA==}
@@ -2909,13 +2900,13 @@ packages:
     resolution: {integrity: sha512-3dOsAHXXUkQTpOYcoAxLIorMTp4gIQr5IW3iVb7A7lFIp0VHhnynm9izx6TssdrIcVIESAlVjtnO2K8bg+Coew==}
     engines: {node: '>=12'}
 
-  source-map-js@1.2.1:
-    resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
-    engines: {node: '>=0.10.0'}
-
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
+
+  source-map-js@1.2.4:
+    resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
+    engines: {node: '>=6.0.0'}
 
   source-map-support@0.5.21:
     resolution: {integrity: sha512-uBHU3L3czsIyYXKX88fdrGovxdSCoTGDRZ6SYXtSRxLZUzHg5P/66Ht6uoUlHu9EZod+inXhKo3qQgwXUT/y1w==}
@@ -3205,8 +3196,8 @@ packages:
     peerDependencies:
       vue: ^3.2.0
 
-  vue@3.5.45:
-    resolution: {integrity: sha512-3cvsib8m9c0vB24+MDKsgcW4+Da4xaBl9Z/5Tbm2pmSIsRPxcil4cdXjXlVsmJ2g64XJo5h+IRd7rsdGT9pZaw==}
+  vue@3.5.46:
+    resolution: {integrity: sha512-0kW5CgfjMPBqmH158049SaE1muufp+K/ZyrwvSEwrwYky6QB7zL2y8kXfruneKb9O12eh0xAJL6CVSpzb9o0Kg==}
     peerDependencies:
       typescript: '*'
     peerDependenciesMeta:
@@ -4775,74 +4766,74 @@ snapshots:
 
   '@types/web-bluetooth@0.0.17': {}
 
-  '@vitejs/plugin-vue@4.3.3(vite@4.4.9(@types/node@20.5.6)(sass@1.66.1)(terser@5.19.2))(vue@3.5.45)':
+  '@vitejs/plugin-vue@4.3.3(vite@4.4.9(@types/node@20.5.6)(sass@1.66.1)(terser@5.19.2))(vue@3.5.46)':
     dependencies:
       vite: 4.4.9(@types/node@20.5.6)(sass@1.66.1)(terser@5.19.2)
-      vue: 3.5.45
+      vue: 3.5.46
 
-  '@vue/compiler-core@3.5.45':
+  '@vue/compiler-core@3.5.46':
     dependencies:
       '@babel/parser': 7.29.13
-      '@vue/shared': 3.5.45
+      '@vue/shared': 3.5.46
       entities: 7.0.1
       estree-walker: 2.0.2
-      source-map-js: 1.2.2
+      source-map-js: 1.2.4
 
-  '@vue/compiler-dom@3.5.45':
+  '@vue/compiler-dom@3.5.46':
     dependencies:
-      '@vue/compiler-core': 3.5.45
-      '@vue/shared': 3.5.45
+      '@vue/compiler-core': 3.5.46
+      '@vue/shared': 3.5.46
 
-  '@vue/compiler-sfc@3.5.45':
+  '@vue/compiler-sfc@3.5.46':
     dependencies:
       '@babel/parser': 7.29.13
-      '@vue/compiler-core': 3.5.45
-      '@vue/compiler-dom': 3.5.45
-      '@vue/compiler-ssr': 3.5.45
-      '@vue/shared': 3.5.45
+      '@vue/compiler-core': 3.5.46
+      '@vue/compiler-dom': 3.5.46
+      '@vue/compiler-ssr': 3.5.46
+      '@vue/shared': 3.5.46
       estree-walker: 2.0.2
       magic-string: 0.30.21
       postcss: 8.5.32
-      source-map-js: 1.2.2
+      source-map-js: 1.2.4
 
-  '@vue/compiler-ssr@3.5.45':
+  '@vue/compiler-ssr@3.5.46':
     dependencies:
-      '@vue/compiler-dom': 3.5.45
-      '@vue/shared': 3.5.45
+      '@vue/compiler-dom': 3.5.46
+      '@vue/shared': 3.5.46
 
   '@vue/devtools-api@6.5.0': {}
 
-  '@vue/reactivity@3.5.45':
+  '@vue/reactivity@3.5.46':
     dependencies:
-      '@vue/shared': 3.5.45
+      '@vue/shared': 3.5.46
 
   '@vue/repl@2.5.8': {}
 
-  '@vue/runtime-core@3.5.45':
+  '@vue/runtime-core@3.5.46':
     dependencies:
-      '@vue/reactivity': 3.5.45
-      '@vue/shared': 3.5.45
+      '@vue/reactivity': 3.5.46
+      '@vue/shared': 3.5.46
 
-  '@vue/runtime-dom@3.5.45':
+  '@vue/runtime-dom@3.5.46':
     dependencies:
-      '@vue/reactivity': 3.5.45
-      '@vue/runtime-core': 3.5.45
-      '@vue/shared': 3.5.45
-      csstype: 3.2.3
+      '@vue/reactivity': 3.5.46
+      '@vue/runtime-core': 3.5.46
+      '@vue/shared': 3.5.46
+      csstype: 3.2.4
 
-  '@vue/server-renderer@3.5.45':
+  '@vue/server-renderer@3.5.46':
     dependencies:
-      '@vue/compiler-ssr': 3.5.45
-      '@vue/runtime-dom': 3.5.45
-      '@vue/shared': 3.5.45
+      '@vue/compiler-ssr': 3.5.46
+      '@vue/runtime-dom': 3.5.46
+      '@vue/shared': 3.5.46
 
   '@vue/shared@3.5.42': {}
 
-  '@vue/shared@3.5.45': {}
+  '@vue/shared@3.5.46': {}
 
   '@vuepress/bundler-vite@2.0.0-beta.66(@types/node@20.5.6)(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)':
     dependencies:
-      '@vitejs/plugin-vue': 4.3.3(vite@4.4.9(@types/node@20.5.6)(sass@1.66.1)(terser@5.19.2))(vue@3.5.45)
+      '@vitejs/plugin-vue': 4.3.3(vite@4.4.9(@types/node@20.5.6)(sass@1.66.1)(terser@5.19.2))(vue@3.5.46)
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/shared': 2.0.0-beta.66
@@ -4853,8 +4844,8 @@ snapshots:
       postcss-load-config: 4.0.1(postcss@8.5.30)
       rollup: 3.28.1
       vite: 4.4.9(@types/node@20.5.6)(sass@1.66.1)(terser@5.19.2)
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
     transitivePeerDependencies:
       - '@types/node'
       - '@vue/composition-api'
@@ -4886,9 +4877,9 @@ snapshots:
     dependencies:
       '@vue/devtools-api': 6.5.0
       '@vuepress/shared': 2.0.0-beta.66
-      '@vueuse/core': 10.3.0(vue@3.5.45)
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - typescript
@@ -4899,7 +4890,7 @@ snapshots:
       '@vuepress/markdown': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      vue: 3.5.45
+      vue: 3.5.46
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
@@ -4932,8 +4923,8 @@ snapshots:
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
       ts-debounce: 4.0.0
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
@@ -4945,7 +4936,7 @@ snapshots:
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
       ts-debounce: 4.0.0
-      vue: 3.5.45
+      vue: 3.5.46
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
@@ -4972,7 +4963,7 @@ snapshots:
       '@vuepress/markdown': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      vue: 3.5.45
+      vue: 3.5.46
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
@@ -4994,7 +4985,7 @@ snapshots:
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
       medium-zoom: 1.0.8
-      vue: 3.5.45
+      vue: 3.5.46
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
@@ -5005,8 +4996,8 @@ snapshots:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
@@ -5038,7 +5029,7 @@ snapshots:
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      vue: 3.5.45
+      vue: 3.5.46
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
@@ -5049,7 +5040,7 @@ snapshots:
       '@mdit-vue/types': 0.12.0
       '@vue/shared': 3.5.42
 
-  '@vuepress/theme-default@2.0.0-beta.66(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)':
+  '@vuepress/theme-default@2.0.0-beta.66(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)':
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
@@ -5065,12 +5056,12 @@ snapshots:
       '@vuepress/plugin-theme-data': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vueuse/core': 10.3.0(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
       sass: 1.66.1
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
@@ -5092,31 +5083,31 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@vueuse/core@10.3.0(vue@3.5.45)':
+  '@vueuse/core@10.3.0(vue@3.5.46)':
     dependencies:
       '@types/web-bluetooth': 0.0.17
       '@vueuse/metadata': 10.3.0
-      '@vueuse/shared': 10.3.0(vue@3.5.45)
-      vue-demi: 0.14.5(vue@3.5.45)
+      '@vueuse/shared': 10.3.0(vue@3.5.46)
+      vue-demi: 0.14.5(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - vue
 
   '@vueuse/metadata@10.3.0': {}
 
-  '@vueuse/shared@10.3.0(vue@3.5.45)':
+  '@vueuse/shared@10.3.0(vue@3.5.46)':
     dependencies:
-      vue-demi: 0.14.5(vue@3.5.45)
+      vue-demi: 0.14.5(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - vue
 
   '@waline/client@2.15.6':
     dependencies:
-      '@vueuse/core': 10.3.0(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
       autosize: 6.0.1
       marked: 4.3.0
-      vue: 3.5.45
+      vue: 3.5.46
     transitivePeerDependencies:
       - '@vue/composition-api'
       - typescript
@@ -5558,7 +5549,7 @@ snapshots:
 
   css-what@6.1.0: {}
 
-  csstype@3.2.3: {}
+  csstype@3.2.4: {}
 
   custom-event-polyfill@1.0.7: {}
 
@@ -6674,16 +6665,16 @@ snapshots:
     dependencies:
       brace-expansion: 2.0.1
 
-  minimizer-webpack-plugin@5.13.0(esbuild@0.18.20)(postcss@8.5.28)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)):
+  minimizer-webpack-plugin@5.13.0(esbuild@0.18.20)(postcss@8.5.30)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.5.0
       terser: 5.51.2
-      webpack: 5.111.1(esbuild@0.18.20)(postcss@8.5.28)
+      webpack: 5.111.1(esbuild@0.18.20)(postcss@8.5.30)
     optionalDependencies:
       esbuild: 0.18.20
-      postcss: 8.5.28
+      postcss: 8.5.30
     optional: true
 
   mitt@3.0.1: {}
@@ -6698,9 +6689,6 @@ snapshots:
   mri@1.2.0: {}
 
   ms@2.1.2: {}
-
-  nanoid@3.3.18:
-    optional: true
 
   nanoid@3.3.20: {}
 
@@ -6824,13 +6812,6 @@ snapshots:
 
   postcss-value-parser@4.2.0: {}
 
-  postcss@8.5.28:
-    dependencies:
-      nanoid: 3.3.18
-      picocolors: 1.1.1
-      source-map-js: 1.2.1
-    optional: true
-
   postcss@8.5.30:
     dependencies:
       nanoid: 3.3.20
@@ -6841,7 +6822,7 @@ snapshots:
     dependencies:
       nanoid: 3.3.20
       picocolors: 1.1.1
-      source-map-js: 1.2.2
+      source-map-js: 1.2.4
 
   pretty-bytes@5.6.0: {}
 
@@ -6977,10 +6958,10 @@ snapshots:
 
   safer-buffer@2.1.2: {}
 
-  sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)):
+  sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)):
     dependencies:
       neo-async: 2.6.2
-      webpack: 5.111.1(esbuild@0.18.20)(postcss@8.5.28)
+      webpack: 5.111.1(esbuild@0.18.20)(postcss@8.5.30)
     optionalDependencies:
       sass: 1.66.1
     optional: true
@@ -7043,10 +7024,9 @@ snapshots:
 
   slash@4.0.0: {}
 
-  source-map-js@1.2.1:
-    optional: true
-
   source-map-js@1.2.2: {}
+
+  source-map-js@1.2.4: {}
 
   source-map-support@0.5.21:
     dependencies:
@@ -7311,62 +7291,62 @@ snapshots:
       sass: 1.66.1
       terser: 5.19.2
 
-  vue-demi@0.14.5(vue@3.5.45):
+  vue-demi@0.14.5(vue@3.5.46):
     dependencies:
-      vue: 3.5.45
+      vue: 3.5.46
 
-  vue-router@4.2.4(vue@3.5.45):
+  vue-router@4.2.4(vue@3.5.46):
     dependencies:
       '@vue/devtools-api': 6.5.0
-      vue: 3.5.45
+      vue: 3.5.46
 
-  vue@3.5.45:
+  vue@3.5.46:
     dependencies:
-      '@vue/compiler-dom': 3.5.45
-      '@vue/compiler-sfc': 3.5.45
-      '@vue/runtime-dom': 3.5.45
-      '@vue/server-renderer': 3.5.45
-      '@vue/shared': 3.5.45
+      '@vue/compiler-dom': 3.5.46
+      '@vue/compiler-sfc': 3.5.46
+      '@vue/runtime-dom': 3.5.46
+      '@vue/server-renderer': 3.5.46
+      '@vue/shared': 3.5.46
 
-  vuepress-plugin-auto-catalog@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-auto-catalog@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-plugin-components: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-plugin-components: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-blog2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-blog2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
       chokidar: 3.5.3
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-comment2@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-comment2@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/shared': 2.0.0-beta.66
@@ -7375,26 +7355,26 @@ snapshots:
       artalk: 2.5.5
       giscus: 1.3.0
       twikoo: 1.6.17
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-components@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-components@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@stackblitz/sdk': 1.9.0
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vueuse/core': 10.3.0(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
       artplayer: 5.0.9
       balloon-css: 1.2.0
       create-codepen: 0.0.3
@@ -7404,73 +7384,73 @@ snapshots:
       plyr: 3.7.8
       qrcode: 1.5.3
       vidstack: 0.6.13
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-plugin-reading-time2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-plugin-reading-time2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-copy-code2@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-copy-code2@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vueuse/core': 10.3.0(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
       balloon-css: 1.2.0
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-copyright2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-copyright2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vueuse/core': 10.3.0(vue@3.5.45)
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      '@vueuse/core': 10.3.0(vue@3.5.46)
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-feed2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-feed2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
       cheerio: 1.0.0-rc.12
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
       xml-js: 1.6.11
     optionalDependencies:
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-md-enhance@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-md-enhance@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@babel/core': 7.22.11(supports-color@7.2.0)
       '@mdit/plugin-align': 0.4.8
@@ -7498,7 +7478,7 @@ snapshots:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vueuse/core': 10.3.0(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
       balloon-css: 1.2.0
       chart.js: 4.4.0
       echarts: 5.4.3
@@ -7508,139 +7488,139 @@ snapshots:
       markdown-it: 13.0.1
       mermaid: 10.3.1(supports-color@7.2.0)
       reveal.js: 4.5.0
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-photo-swipe@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-photo-swipe@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vueuse/core': 10.3.0(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
       photoswipe: 5.3.8
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-pwa2@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-pwa2@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vueuse/core': 10.3.0(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
       mitt: 3.0.1
       register-service-worker: 1.7.2
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
       workbox-build: 7.0.0(supports-color@7.2.0)
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@types/babel__core'
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-reading-time2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-reading-time2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
-      vue: 3.5.45
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-rtl@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-rtl@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      vue: 3.5.45
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-sass-palette@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-sass-palette@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
       chokidar: 3.5.3
       sass: 1.66.1
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-seo2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-seo2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-plugin-sitemap2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-plugin-sitemap2@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
       sitemap: 7.1.1
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-shared@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-shared@2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vueuse/core': 10.3.0(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
       cheerio: 1.0.0-rc.12
       dayjs: 1.11.9
       execa: 7.2.0
@@ -7648,17 +7628,17 @@ snapshots:
       gray-matter: 4.0.3
       semver: 7.5.4
       striptags: 3.2.0
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
     optionalDependencies:
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-theme-hope@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)):
+  vuepress-theme-hope@2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)):
     dependencies:
       '@vuepress/cli': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/client': 2.0.0-beta.66
@@ -7672,48 +7652,48 @@ snapshots:
       '@vuepress/plugin-theme-data': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/shared': 2.0.0-beta.66
       '@vuepress/utils': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vueuse/core': 10.3.0(vue@3.5.45)
+      '@vueuse/core': 10.3.0(vue@3.5.46)
       balloon-css: 1.2.0
       bcrypt-ts: 4.0.0
       cheerio: 1.0.0-rc.12
       chokidar: 3.5.3
       gray-matter: 4.0.3
-      vue: 3.5.45
-      vue-router: 4.2.4(vue@3.5.45)
-      vuepress-plugin-auto-catalog: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-blog2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-comment2: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-components: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-copy-code2: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-copyright2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-feed2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-md-enhance: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-photo-swipe: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-pwa2: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-reading-time2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-rtl: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-seo2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-plugin-sitemap2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
-      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45))
+      vue: 3.5.46
+      vue-router: 4.2.4(vue@3.5.46)
+      vuepress-plugin-auto-catalog: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-blog2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-comment2: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-components: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-copy-code2: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-copyright2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-feed2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-md-enhance: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-photo-swipe: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-pwa2: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-reading-time2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-rtl: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-sass-palette: 2.0.0-beta.235(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-seo2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-plugin-sitemap2: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
+      vuepress-shared: 2.0.0-beta.235(supports-color@7.2.0)(vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))(vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46))
     optionalDependencies:
-      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
-      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      sass-loader: 13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
+      vuepress: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@types/babel__core'
       - '@vue/composition-api'
       - supports-color
       - typescript
 
-  vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45):
+  vuepress-vite@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46):
     dependencies:
       '@vuepress/bundler-vite': 2.0.0-beta.66(@types/node@20.5.6)(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)
       '@vuepress/cli': 2.0.0-beta.66(supports-color@7.2.0)
       '@vuepress/client': 2.0.0-beta.66
       '@vuepress/core': 2.0.0-beta.66(supports-color@7.2.0)
-      '@vuepress/theme-default': 2.0.0-beta.66(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(supports-color@7.2.0)
-      vue: 3.5.45
+      '@vuepress/theme-default': 2.0.0-beta.66(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(supports-color@7.2.0)
+      vue: 3.5.46
     transitivePeerDependencies:
       - '@types/node'
       - '@vue/composition-api'
@@ -7728,9 +7708,9 @@ snapshots:
       - ts-node
       - typescript
 
-  vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45):
+  vuepress@2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46):
     dependencies:
-      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.45)
+      vuepress-vite: 2.0.0-beta.66(@types/node@20.5.6)(@vuepress/client@2.0.0-beta.66)(sass-loader@13.3.3(sass@1.66.1)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30)))(sass@1.66.1)(supports-color@7.2.0)(terser@5.19.2)(vue@3.5.46)
     transitivePeerDependencies:
       - '@types/node'
       - '@vue/composition-api'
@@ -7763,7 +7743,7 @@ snapshots:
   webpack-sources@3.6.0:
     optional: true
 
-  webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28):
+  webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30):
     dependencies:
       '@types/estree': 1.0.9
       '@types/json-schema': 7.0.15
@@ -7777,7 +7757,7 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.13.0(esbuild@0.18.20)(postcss@8.5.28)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.28))
+      minimizer-webpack-plugin: 5.13.0(esbuild@0.18.20)(postcss@8.5.30)(webpack@5.111.1(esbuild@0.18.20)(postcss@8.5.30))
       schema-utils: 4.5.0
       tapable: 2.3.3
       watchpack: 2.6.1
